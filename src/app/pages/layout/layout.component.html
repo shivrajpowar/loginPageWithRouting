@@ -1,0 +1,47 @@
+<!-- <p>layout works!</p> -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark" *ngIf="!isDashboard">
+    <div class="container-fluid">
+        <a class="navbar-brand" routerLink="/">MyApp</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/home" routerLinkActive="active">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" routerLink="/about" routerLinkActive="active">About</a>
+                </li>
+              <li class="nav-item">
+                    <a class="nav-link" routerLink="/dashboard" routerLinkActive="active">DashBoard</a>
+                </li>
+            </ul>
+
+            <!-- ✅ Logout Button (right-aligned) -->
+           <button class="btn btn-outline-danger btn-sm" (click)="onLogout()">          <!-- *ngIf="isLoggedIn" -->
+                Logout
+            </button>
+        </div>
+    </div>
+</nav>
+
+
+<!-- ✅ Page content
+<div class="container mt-4">
+  <div class="row">
+    <div class="col-md-4">
+      <label for="Name">Enter Your Name:</label>
+      <input type="text" class="form-control" id="Name" placeholder="Enter Name" [(ngModel)]="userName">
+      <button class="btn btn-primary mt-2" (click)="goToGreeting()">Submit</button>
+    </div>
+  </div>
+</div>  -->
+
+<router-outlet></router-outlet>
+
+<!-- <router-outlet /> -->
